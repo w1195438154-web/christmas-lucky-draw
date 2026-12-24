@@ -1,0 +1,9 @@
+/*
+!/.gitignore
+!/index.html
+!/images/
+/images/*
+!/images/train.png
+!/images/christmas-pig.jpg
+!/images/favicon.svg
+!/images/grain.svg
